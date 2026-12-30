@@ -24,7 +24,18 @@ py -3 tools/serve_local.py --port 18940 --lan
 
 > 注：iPhone Safari 的「添加到主屏幕」完整离线 Service Worker 能力需要 **HTTPS**，局域网 HTTP 仅适合临时预览，正式使用请按下方步骤免费部署到 Cloudflare Pages。
 
-## 免费部署到 Cloudflare Pages（HTTPS，永久不过期）
+## 线上地址与更新方式（GitHub Pages · 永久免费 HTTPS）
+
+- **正式访问地址**：`https://kesawuzq.github.io/tiedao-jixing-pwa/`
+- **GitHub 仓库**：`https://github.com/kesawuzq/tiedao-jixing-pwa`（纯代码与公开路网/时刻资源，**不含任何个人车票数据**）
+- **以后在 Windows 上改完代码一键更新上线**：
+  ```powershell
+  # 先提交修改到 main，然后执行：
+  powershell -ExecutionPolicy Bypass -File .\tools\publish_gh_pages.ps1
+  ```
+- *说明*：GitHub Pages 纯静态托管支持全部核心功能（国铁/私铁地图、74 条全国联络线、4 项防断线、168,074 条历史时刻、离线 PP-OCRv4 拍照识票、车票导入导出）；仅两个可选跨域联网小功能（RailLog 补抓缺失停站、联网查动车组车型）需搭配下方可选的 Cloudflare Pages 才启用。
+
+## 备选部署：Cloudflare Pages（如需启用联网查车型代理）
 
 本项目最大单文件为 `14.16 MB`（`ort-wasm-simd-threaded.wasm`），全部 121 个文件均远小于 Cloudflare Pages `25 MB` 单文件上限，可直接免费托管。
 
