@@ -1,0 +1,26 @@
+{
+  "name": "铁道纪行",
+  "short_name": "铁道纪行",
+  "description": "私人铁路旅行记录、全国线网地图、历史时刻查询与离线识票",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F2F5FA",
+  "theme_color": "#15366B",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
