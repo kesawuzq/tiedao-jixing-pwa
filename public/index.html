@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="铁道纪行" />
+  <meta name="theme-color" content="#15366B" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>铁道纪行</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Full-bleed interactive railway canvas -->
+    <div id="map-wrap">
+      <canvas id="map-canvas"></canvas>
+      <div id="map-loading" class="glass-pill">正在展开线网图…</div>
+    </div>
+
+    <!-- iPad landscape persistent left frosted sidebar -->
+    <aside id="ipad-sidebar" class="glass-panel hidden"></aside>
+
+    <!-- Floating map chrome (masthead, search, legend, callout, controls) -->
+    <div id="map-tools"></div>
+
+    <!-- iPhone portrait full-screen Wallet page -->
+    <section id="wallet-page" class="hidden"></section>
+
+    <!-- iPhone portrait floating bottom tab capsule + circular + button -->
+    <nav id="bottom-bar" aria-label="主导航"></nav>
+
+    <!-- iOS-style bottom sheet / modal host -->
+    <div id="sheet-host"></div>
+
+    <!-- Toast notifications -->
+    <div id="toast-host"></div>
+
+    <!-- Service Worker update prompt -->
+    <div id="sw-update-banner" class="glass-panel sw-banner hidden">
+      <span>发现《铁道纪行》新版本</span>
+      <button id="btn-sw-reload" class="btn-primary sm">立即更新</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
